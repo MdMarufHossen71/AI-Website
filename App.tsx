@@ -11,6 +11,7 @@ import Contact from './components/Contact';
 import ChatBot from './components/ChatBot';
 import StickyCTA from './components/StickyCTA';
 import CookieConsent from './components/CookieConsent';
+import ScrollToTop from './components/ScrollToTop';
 
 const SOCIAL_LINKS = [
   { 
@@ -104,6 +105,7 @@ const App: React.FC = () => {
       <ChatBot />
       <StickyCTA />
       <CookieConsent />
+      <ScrollToTop />
     </div>
   );
 };

@@ -21,13 +21,22 @@ const Header: React.FC = () => {
           MarketMaster<span className="text-brand-500">.</span>
         </div>
         
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-6 lg:gap-8">
           <a href="#" className="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Home</a>
           <a href="#projects" className="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Projects</a>
           <a href="#strategy" className="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">AI Lab</a>
-          <button className="px-5 py-2.5 bg-brand-600 hover:bg-brand-500 text-white rounded-full text-sm font-bold transition-all">
-            Get Started
-          </button>
+          
+          <div className="flex items-center gap-3">
+            <button className="px-5 py-2.5 bg-white/5 hover:bg-white/10 border border-white/10 text-white rounded-full text-sm font-bold transition-all">
+              Get Started
+            </button>
+            <a 
+              href="#contact" 
+              className="px-5 py-2.5 bg-gradient-to-r from-brand-600 to-purple-600 hover:from-brand-500 hover:to-purple-500 text-white rounded-full text-sm font-bold transition-all shadow-lg shadow-brand-600/20 active:scale-95"
+            >
+              Book a Call
+            </a>
+          </div>
         </nav>
 
         <button className="md:hidden text-gray-300">
