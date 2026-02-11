@@ -1,0 +1,8 @@
+{
+  "name": "MarketMaster AI Portfolio",
+  "description": "A high-end digital marketing portfolio featuring real-time AI insights, a deep-thinking strategy chatbot, and live trend analysis powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
